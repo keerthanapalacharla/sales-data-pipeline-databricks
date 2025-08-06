@@ -1,0 +1,6 @@
+CustomerID,CustomerName,Product,Category,Quantity,Price,PurchaseDate
+101,Alice,iPhone 13,Electronics,1,699.99,2025-08-01
+102,Bob,Yoga Mat,Fitness,2,25.00,2025-08-03
+103,Charlie,Blender,Home,1,49.99,2025-08-02
+104,David,Headphones,Electronics,1,199.99,2025-08-01
+105,Eve,Treadmill,Fitness,1,899.00,2025-08-05
